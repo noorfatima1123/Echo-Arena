@@ -1,0 +1,53 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# next.js
+.next/
+out/
+
+# production
+build/
+
+# testing
+coverage/
+.pytest_cache/
+*.pyc
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+
+# environment
+.env
+.env.local
+.env*.local
+
+# ide
+.vscode/
+.idea/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# python virtual env
+backend/venv/
